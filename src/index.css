@@ -1,6 +1,24 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+:root {
+  --fold-bg: #08141e;
+  --fold-card: #0e1e2e;
+  --fold-card-inner: #0b1926;
+  --fold-border: #1a3147;
+  --fold-nav: #0b1a28;
+  --fold-accent: #22c55e;
+}
+
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--fold-bg);
+  color: #f8fafc;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+/* Smooth Dynamic Island spring animation */
+.island-transition {
+  transition: all 0.35s cubic-bezier(0.32, 0.72, 0, 1);
 }
